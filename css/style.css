@@ -1100,6 +1100,73 @@ margin:0 auto;
 padding:11px 16px;
 }
 
+/* 最终优化：加载、键盘操作与滚动动效 */
+
+a:focus-visible,
+button:focus-visible {
+outline:3px solid rgba(65, 133, 240, 0.72);
+outline-offset:4px;
+}
+
+.content-section {
+content-visibility:auto;
+contain-intrinsic-size:800px;
+}
+
+.project-card img,
+.detail-cover img {
+aspect-ratio:3 / 2;
+}
+
+.reveal-item {
+opacity:0;
+transform:translateY(24px);
+transition:
+opacity 0.65s ease var(--reveal-delay, 0ms),
+transform 0.65s ease var(--reveal-delay, 0ms);
+}
+
+.reveal-item.revealed {
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:480px) {
+.logo-name {
+font-size:17px;
+}
+
+.hero h2 {
+font-size:44px;
+}
+
+.hero-role {
+font-size:19px;
+}
+
+.contact-copy h2,
+.section-heading h2 {
+font-size:34px;
+}
+
+.site-footer {
+padding-right:20px;
+padding-left:20px;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+html {
+scroll-behavior:auto;
+}
+
+.reveal-item {
+opacity:1;
+transform:none;
+transition:none;
+}
+}
+
 .nav-toggle {
 display:block;
 }

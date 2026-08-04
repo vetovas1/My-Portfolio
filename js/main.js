@@ -65,6 +65,29 @@ const sectionObserver = new IntersectionObserver(entries => {
 
 observedSections.forEach(section => sectionObserver.observe(section));
 
+const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("revealed");
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    rootMargin: "0px 0px -8%",
+    threshold: 0.08
+});
+
+function observeReveal(item, delay = 0) {
+    item.classList.add("reveal-item");
+    item.style.setProperty("--reveal-delay", `${delay}ms`);
+    revealObserver.observe(item);
+}
+
+document.querySelectorAll(
+    ".section-heading, .about-layout, .about-stats, .skill-card, " +
+    ".journey-item, .contact-card"
+).forEach((item, index) => observeReveal(item, Math.min(index % 4, 3) * 70));
+
 function createProjectLink(url, label) {
     if (!url) {
         return "";
@@ -93,7 +116,8 @@ fetch("data/projects.json")
 
             card.innerHTML = `
                 <div class="project-image-wrap">
-                    <img src="${project.image}" alt="${project.title}项目预览图">
+                    <img src="${project.image}" alt="${project.title}项目预览图"
+                        width="1536" height="1024" loading="lazy" decoding="async">
                     <span class="project-status">${project.status}</span>
                 </div>
                 <div class="project-content">
@@ -112,6 +136,7 @@ fetch("data/projects.json")
             `;
 
             projectList.appendChild(card);
+            observeReveal(card);
         });
     })
     .catch(error => {
