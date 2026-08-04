@@ -119,6 +119,58 @@ margin-right:15px;
 
 @media(max-width:600px){
 
+.intro-screen {
+
+
+padding:24px;
+
+
+}
+
+.intro-eyebrow {
+
+
+font-size:11px;
+
+letter-spacing:0.18em;
+
+
+}
+
+.intro-title {
+
+
+font-size:40px;
+
+
+}
+
+.intro-subtitle {
+
+
+font-size:20px;
+
+
+}
+
+.intro-description {
+
+
+font-size:15px;
+
+
+}
+
+.intro-hint {
+
+
+width:100%;
+
+text-align:center;
+
+
+}
+
 
 header{
 
@@ -190,6 +242,351 @@ color:white;
 
 
 background-color:#000;
+
+
+}
+
+body.intro-active {
+
+
+overflow:hidden;
+
+
+}
+
+.intro-screen {
+
+
+position:fixed;
+
+inset:0;
+
+z-index:1000;
+
+display:grid;
+
+place-items:center;
+
+overflow:hidden;
+
+padding:32px;
+
+color:#f8fbff;
+
+background:
+radial-gradient(circle at 50% 120%, rgba(33, 150, 243, 0.2), transparent 42%),
+linear-gradient(135deg, #050b14 0%, #091526 52%, #050910 100%);
+
+transition:opacity 0.75s ease, visibility 0.75s ease;
+
+
+}
+
+.intro-screen[hidden] {
+
+
+display:none;
+
+
+}
+
+.intro-screen-leaving {
+
+
+opacity:0;
+
+visibility:hidden;
+
+
+}
+
+.intro-grid {
+
+
+position:absolute;
+
+inset:0;
+
+opacity:0.16;
+
+background-image:
+linear-gradient(rgba(130, 180, 255, 0.18) 1px, transparent 1px),
+linear-gradient(90deg, rgba(130, 180, 255, 0.18) 1px, transparent 1px);
+
+background-size:48px 48px;
+
+mask-image:linear-gradient(to bottom, transparent, black 25%, black 75%, transparent);
+
+
+}
+
+.intro-glow {
+
+
+position:absolute;
+
+width:420px;
+
+height:420px;
+
+border-radius:50%;
+
+filter:blur(90px);
+
+opacity:0.24;
+
+animation:intro-float 9s ease-in-out infinite;
+
+
+}
+
+.intro-glow-one {
+
+
+top:-160px;
+
+left:-80px;
+
+background:#2677ff;
+
+
+}
+
+.intro-glow-two {
+
+
+right:-100px;
+
+bottom:-180px;
+
+background:#7b46e8;
+
+animation-delay:-4s;
+
+
+}
+
+.intro-content {
+
+
+position:relative;
+
+z-index:1;
+
+max-width:760px;
+
+text-align:center;
+
+animation:intro-rise 0.9s ease both;
+
+
+}
+
+.intro-eyebrow {
+
+
+margin:0 0 24px;
+
+color:#78b7ff;
+
+font-family:Arial, sans-serif;
+
+font-size:13px;
+
+font-weight:700;
+
+letter-spacing:0.28em;
+
+
+}
+
+.intro-title {
+
+
+margin:0;
+
+font-size:clamp(42px, 7vw, 82px);
+
+font-weight:700;
+
+letter-spacing:0.06em;
+
+line-height:1.16;
+
+text-shadow:0 0 34px rgba(72, 146, 255, 0.24);
+
+
+}
+
+.intro-subtitle {
+
+
+margin:22px 0 12px;
+
+color:#a9cbf8;
+
+font-size:clamp(20px, 3vw, 30px);
+
+letter-spacing:0.12em;
+
+
+}
+
+.intro-description {
+
+
+margin:0 auto 36px;
+
+color:#a9b8cc;
+
+font-size:17px;
+
+line-height:1.9;
+
+
+}
+
+.intro-enter {
+
+
+display:inline-flex;
+
+align-items:center;
+
+gap:16px;
+
+padding:15px 26px;
+
+border:1px solid rgba(132, 190, 255, 0.45);
+
+border-radius:999px;
+
+color:white;
+
+background:linear-gradient(135deg, rgba(35, 116, 235, 0.88), rgba(100, 69, 208, 0.88));
+
+box-shadow:0 14px 40px rgba(31, 100, 220, 0.26);
+
+font-family:inherit;
+
+font-size:16px;
+
+cursor:pointer;
+
+transition:transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+
+
+}
+
+.intro-enter:hover {
+
+
+transform:translateY(-3px);
+
+border-color:rgba(186, 220, 255, 0.8);
+
+box-shadow:0 18px 50px rgba(31, 100, 220, 0.4);
+
+
+}
+
+.intro-enter:focus-visible {
+
+
+outline:3px solid rgba(150, 205, 255, 0.9);
+
+outline-offset:5px;
+
+
+}
+
+.intro-arrow {
+
+
+font-family:Arial, sans-serif;
+
+font-size:21px;
+
+transition:transform 0.25s ease;
+
+
+}
+
+.intro-enter:hover .intro-arrow {
+
+
+transform:translateX(4px);
+
+
+}
+
+.intro-hint {
+
+
+position:absolute;
+
+bottom:25px;
+
+left:50%;
+
+z-index:1;
+
+margin:0;
+
+color:#718198;
+
+font-size:13px;
+
+letter-spacing:0.16em;
+
+transform:translateX(-50%);
+
+
+}
+
+@keyframes intro-rise {
+
+
+from {
+opacity:0;
+transform:translateY(24px);
+}
+
+to {
+opacity:1;
+transform:translateY(0);
+}
+
+
+}
+
+@keyframes intro-float {
+
+
+0%, 100% {
+transform:translate3d(0, 0, 0) scale(1);
+}
+
+50% {
+transform:translate3d(28px, 22px, 0) scale(1.08);
+}
+
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+
+.intro-content,
+.intro-glow {
+animation:none;
+}
+
+.intro-screen,
+.intro-enter,
+.intro-arrow {
+transition:none;
+}
 
 
 }

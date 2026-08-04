@@ -1,8 +1,19 @@
 const year = document.getElementById("year");
 const projectList = document.getElementById("project-list");
 const themeButton = document.getElementById("theme-toggle");
+const introScreen = document.getElementById("intro-screen");
+const introEnter = document.getElementById("intro-enter");
 
 year.textContent = new Date().getFullYear();
+
+introEnter.addEventListener("click", () => {
+    introScreen.classList.add("intro-screen-leaving");
+    document.body.classList.remove("intro-active");
+
+    window.setTimeout(() => {
+        introScreen.hidden = true;
+    }, 800);
+});
 
 function createProjectLink(url, label) {
     if (!url) {
