@@ -85,7 +85,7 @@ function observeReveal(item, delay = 0) {
 
 document.querySelectorAll(
     ".section-heading, .about-layout, .about-stats, .skill-card, " +
-    ".journey-item, .contact-card"
+    ".journey-item, .feedback-banner, .feedback-card, .contact-card"
 ).forEach((item, index) => observeReveal(item, Math.min(index % 4, 3) * 70));
 
 function createProjectLink(url, label) {

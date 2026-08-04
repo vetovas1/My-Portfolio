@@ -1,0 +1,58 @@
+name: 网站改进建议
+description: 指出不足、报告问题或分享更好的实现方案
+title: "[建议] "
+labels:
+  - feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你愿意帮助我改进！请尽量具体描述你的观察和建议。
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 建议类型
+      options:
+        - 页面设计与视觉
+        - 手机或桌面端体验
+        - 内容表达
+        - 功能与交互
+        - 代码结构与性能
+        - 无障碍与 SEO
+        - 学习方向
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: observation
+    attributes:
+      label: 你发现了什么不足？
+      description: 请说明所在页面、具体位置和实际感受。
+      placeholder: 例如：首页在手机屏幕上……
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你建议如何改进？
+      description: 如果有更好的方案、示例或参考链接，请在这里分享。
+      placeholder: 我建议……因为……
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息
+      description: 可以附上设备、浏览器、截图或其他说明。
+
+  - type: checkboxes
+    id: respectful
+    attributes:
+      label: 交流确认
+      options:
+        - label: 我会以具体、友善和建设性的方式交流。
+          required: true
