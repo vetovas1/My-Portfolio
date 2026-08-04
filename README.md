@@ -14,7 +14,6 @@ This project demonstrates frontend development skills including responsive desig
 - Dark mode support
 - Project showcase system
 - Dynamic project loading
-- Search functionality
 - Modern UI layout
 
 
@@ -28,3 +27,19 @@ This project demonstrates frontend development skills including responsive desig
 
 
 ## Project Structure
+
+```text
+My-Portfolio/
+├── css/style.css
+├── data/projects.json
+├── images/
+│   ├── account.png
+│   └── portfolio.png
+├── js/main.js
+├── projects/accounting.html
+└── index.html
+```
+
+## Live Site
+
+https://vetovas1.github.io/My-Portfolio/

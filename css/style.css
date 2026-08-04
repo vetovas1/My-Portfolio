@@ -49,7 +49,7 @@ section {
 nav a {
 
 
-    color:white;
+    color:#111;
 
 
     margin-right:20px;
@@ -82,6 +82,12 @@ flex-wrap:wrap;
 width:300px;
 
 max-width:100%;
+
+padding:16px;
+
+border-radius:8px;
+
+background-color:#f3f3f3;
 
 
 }
@@ -188,7 +194,35 @@ background-color:#000;
 
 }
 
+.project-links {
+
+
+display:flex;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+
+}
+
+.project-links a {
+
+
+margin-right:0;
+
+
+}
+
 .dark-mode header h1 {
+
+
+color:white;
+
+
+}
+
+.dark-mode nav a {
 
 
 color:white;

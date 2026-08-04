@@ -16,13 +16,13 @@
         "images/portfolio.png",
 
         "github":
-        "https://github.com/yourname",
+        "https://github.com/vetovas1/My-Portfolio",
 
         "demo":
-        "#",
+        "./",
 
         "detail":
-        "#"
+        "#about"
 
     },
 
@@ -44,10 +44,10 @@
         "images/account.png",
 
         "github":
-        "#",
+        null,
 
         "demo":
-        "#",
+        null,
 
         "detail":
         "projects/accounting.html"
