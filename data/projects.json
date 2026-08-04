@@ -25,38 +25,7 @@
         "./",
 
         "detail":
-        null
-
-    },
-
-
-    {
-        "title":"个人记账系统",
-
-        "description":
-        "用于记录收入、支出并进行数据统计的管理系统。",
-
-        "status":
-        "学习项目",
-
-        "technology":
-        [
-            "React",
-            "Python",
-            "SQLite"
-        ],
-
-        "image":
-        "images/account.png",
-
-        "github":
-        null,
-
-        "demo":
-        null,
-
-        "detail":
-        "projects/accounting.html"
+        "projects/portfolio.html"
 
     }
 ]

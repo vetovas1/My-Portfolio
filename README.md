@@ -33,10 +33,11 @@ My-Portfolio/
 ├── css/style.css
 ├── data/projects.json
 ├── images/
-│   ├── account.png
 │   └── portfolio.png
-├── js/main.js
-├── projects/accounting.html
+├── js/
+│   ├── detail.js
+│   └── main.js
+├── projects/portfolio.html
 └── index.html
 ```
 

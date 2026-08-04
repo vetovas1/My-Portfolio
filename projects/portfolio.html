@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="陈嘉祥个人作品展示网站项目详情">
+    <title>个人作品展示网站 · 项目详情</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="detail-page">
+    <header class="site-header" id="site-header">
+        <div class="nav-shell">
+            <a class="site-logo" href="../index.html#home" aria-label="返回作品集首页">
+                <span class="logo-mark">CJ</span>
+                <span class="logo-name">陈嘉祥</span>
+            </a>
+
+            <nav class="detail-nav" aria-label="项目详情导航">
+                <a href="../index.html#projects">返回项目</a>
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到夜间模式">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="detail-main">
+        <section class="detail-hero">
+            <div class="detail-hero-copy">
+                <p class="section-kicker">PROJECT DETAIL · 01</p>
+                <div class="detail-status"><span></span> 已上线</div>
+                <h1>个人作品展示网站</h1>
+                <p>
+                    一个用于介绍个人信息、展示学习技能与记录项目成长的响应式网站，
+                    从基础页面逐步升级为拥有完整视觉体验的在线作品集。
+                </p>
+                <div class="detail-actions">
+                    <a class="button button-primary" href="../index.html">在线查看</a>
+                    <a class="button button-secondary" href="https://github.com/vetovas1/My-Portfolio"
+                        target="_blank" rel="noopener noreferrer">查看源码 ↗</a>
+                </div>
+            </div>
+
+            <div class="detail-cover">
+                <img src="../images/portfolio.png" alt="个人作品展示网站首页预览">
+            </div>
+        </section>
+
+        <section class="detail-overview">
+            <div class="detail-summary-card">
+                <p class="section-kicker">OVERVIEW</p>
+                <h2>项目概览</h2>
+                <p>
+                    这个项目是我的网页开发实践起点。它不仅展示个人介绍和项目，
+                    也让我完整经历了内容组织、响应式设计、交互开发、版本管理和上线发布过程。
+                </p>
+            </div>
+
+            <dl class="detail-meta">
+                <div><dt>项目类型</dt><dd>个人作品集</dd></div>
+                <div><dt>当前状态</dt><dd>持续维护</dd></div>
+                <div><dt>发布平台</dt><dd>GitHub Pages</dd></div>
+                <div><dt>开发年份</dt><dd>2026</dd></div>
+            </dl>
+        </section>
+
+        <section class="detail-content-section">
+            <div class="section-heading">
+                <p class="section-kicker">FEATURES</p>
+                <h2>主要功能</h2>
+            </div>
+            <div class="detail-feature-grid">
+                <article><span>01</span><h3>沉浸式入口</h3><p>通过全屏欢迎界面建立清晰的第一印象。</p></article>
+                <article><span>02</span><h3>响应式布局</h3><p>适配桌面、平板和手机等不同屏幕。</p></article>
+                <article><span>03</span><h3>主题切换</h3><p>支持白天与夜间模式，并记住用户选择。</p></article>
+                <article><span>04</span><h3>动态项目数据</h3><p>通过 JSON 管理项目内容并动态生成卡片。</p></article>
+            </div>
+        </section>
+
+        <section class="detail-content-section detail-tech-section">
+            <div>
+                <p class="section-kicker">TECH STACK</p>
+                <h2>技术与实践</h2>
+                <p>使用基础前端技术完成，不依赖大型框架，重点理解网页本身的结构、样式和交互。</p>
+            </div>
+            <div class="detail-tech-list">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>JSON</span>
+                <span>Git</span>
+                <span>GitHub Pages</span>
+            </div>
+        </section>
+
+        <section class="detail-next">
+            <p>返回作品集，继续了解我的学习与成长。</p>
+            <a class="button button-primary" href="../index.html#projects">返回项目列表 →</a>
+        </section>
+    </main>
+
+    <footer class="site-footer detail-footer">
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> 陈嘉祥</p>
+            <p>个人作品展示网站 · 项目详情</p>
+        </div>
+    </footer>
+
+    <script src="../js/detail.js"></script>
+</body>
+
+</html>
