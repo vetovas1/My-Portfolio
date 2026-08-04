@@ -3,6 +3,10 @@ const projectList = document.getElementById("project-list");
 const themeButton = document.getElementById("theme-toggle");
 const introScreen = document.getElementById("intro-screen");
 const introEnter = document.getElementById("intro-enter");
+const siteHeader = document.getElementById("site-header");
+const siteNav = document.getElementById("site-nav");
+const navToggle = document.getElementById("nav-toggle");
+const navLinks = [...siteNav.querySelectorAll('a[href^="#"]')];
 
 year.textContent = new Date().getFullYear();
 
@@ -14,6 +18,52 @@ introEnter.addEventListener("click", () => {
         introScreen.hidden = true;
     }, 800);
 });
+
+function closeMobileNav() {
+    siteNav.classList.remove("open");
+    navToggle.classList.remove("open");
+    navToggle.setAttribute("aria-expanded", "false");
+    navToggle.setAttribute("aria-label", "打开导航菜单");
+}
+
+navToggle.addEventListener("click", () => {
+    const isOpen = siteNav.classList.toggle("open");
+    navToggle.classList.toggle("open", isOpen);
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+    navToggle.setAttribute("aria-label", isOpen ? "关闭导航菜单" : "打开导航菜单");
+});
+
+navLinks.forEach(link => {
+    link.addEventListener("click", closeMobileNav);
+});
+
+window.addEventListener("scroll", () => {
+    siteHeader.classList.toggle("scrolled", window.scrollY > 18);
+});
+
+const observedSections = navLinks
+    .map(link => document.querySelector(link.getAttribute("href")))
+    .filter(Boolean);
+
+const sectionObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (!entry.isIntersecting) {
+            return;
+        }
+
+        navLinks.forEach(link => {
+            link.classList.toggle(
+                "active",
+                link.getAttribute("href") === `#${entry.target.id}`
+            );
+        });
+    });
+}, {
+    rootMargin: "-35% 0px -55%",
+    threshold: 0
+});
+
+observedSections.forEach(section => sectionObserver.observe(section));
 
 function createProjectLink(url, label) {
     if (!url) {

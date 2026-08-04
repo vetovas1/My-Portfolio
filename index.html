@@ -41,35 +41,30 @@
 </div>
 
 
-<header>
+<header class="site-header" id="site-header">
+    <div class="nav-shell">
+        <a class="site-logo" href="#home" aria-label="返回首页">
+            <span class="logo-mark">CJ</span>
+            <span class="logo-name">陈嘉祥</span>
+        </a>
 
-    <h1>
-        陈嘉祥
-    </h1>
+        <button class="nav-toggle" id="nav-toggle" type="button"
+            aria-label="打开导航菜单" aria-controls="site-nav" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-    <nav>
-
-<a href="#about">
-关于我
-</a>
-
-
-<a href="#skills">
-技能
-</a>
-
-
-<a href="#projects">
-项目
-</a>
-
-
-<button id="theme-toggle" type="button" aria-label="切换到夜间模式">
-🌙
-</button>
-
-
-</nav>
+        <nav class="site-nav" id="site-nav" aria-label="主导航">
+            <a class="active" href="#home">首页</a>
+            <a href="#about">关于我</a>
+            <a href="#skills">技能</a>
+            <a href="#projects">项目</a>
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到夜间模式">
+                🌙
+            </button>
+        </nav>
+    </div>
 </header>
 
 
@@ -77,18 +72,51 @@
 <main>
 
 
-<section>
+<section class="hero" id="home">
+    <div class="hero-copy">
+        <p class="hero-status"><span></span>持续学习与创作中</p>
+        <p class="hero-greeting">你好，我是</p>
+        <h2>陈嘉祥</h2>
+        <p class="hero-role">未来的软件开发者</p>
+        <p class="hero-summary">
+            我正在探索 Web 开发、Python 与 AI 应用，
+            专注于把每一次学习转化为可以真实展示的作品。
+        </p>
 
-    <h2>
-        你好，我是一名未来的软件开发者
-    </h2>
+        <div class="hero-actions">
+            <a class="button button-primary" href="#about">了解我 <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#projects">查看项目</a>
+        </div>
 
+        <div class="hero-stack" aria-label="目前使用的技术">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+        </div>
+    </div>
 
-    <p>
-        正在学习 Web 开发、Python 和 AI 应用开发。
-    </p>
-
-
+    <div class="hero-visual" aria-label="代码编辑器风格的开发者介绍">
+        <div class="code-window">
+            <div class="code-toolbar">
+                <div class="window-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                </div>
+                <span class="code-filename">developer.js</span>
+            </div>
+            <div class="code-body" aria-hidden="true">
+                <p><span class="code-purple">const</span> <span class="code-blue">developer</span> = {</p>
+                <p class="code-indent">name: <span class="code-green">"陈嘉祥"</span>,</p>
+                <p class="code-indent">focus: [<span class="code-green">"Web"</span>, <span class="code-green">"Python"</span>, <span class="code-green">"AI"</span>],</p>
+                <p class="code-indent">mindset: <span class="code-green">"持续学习"</span>,</p>
+                <p class="code-indent">building: <span class="code-orange">true</span></p>
+                <p>};</p>
+                <p class="code-comment">// 下一件作品，正在发生。</p>
+            </div>
+        </div>
+        <div class="visual-badge badge-code"><span>&lt;/&gt;</span> Web</div>
+        <div class="visual-badge badge-ai"><span>✦</span> AI</div>
+    </div>
 </section>
 
 
