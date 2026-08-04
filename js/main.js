@@ -75,7 +75,7 @@ function createProjectLink(url, label) {
         ? ' target="_blank" rel="noopener noreferrer"'
         : "";
 
-    return `<a href="${url}"${attributes}>${label}</a>`;
+    return `<a class="project-action" href="${url}"${attributes}>${label}<span aria-hidden="true">↗</span></a>`;
 }
 
 fetch("data/projects.json")
@@ -92,10 +92,18 @@ fetch("data/projects.json")
             card.className = "project-card";
 
             card.innerHTML = `
-                <img src="${project.image}" alt="${project.title}项目预览图">
-                <h3>${project.title}</h3>
-                <p>${project.description}</p>
-                <p>技术：${project.technology.join(" / ")}</p>
+                <div class="project-image-wrap">
+                    <img src="${project.image}" alt="${project.title}项目预览图">
+                    <span class="project-status">${project.status}</span>
+                </div>
+                <div class="project-content">
+                    <p class="project-index">PROJECT ${String(projects.indexOf(project) + 1).padStart(2, "0")}</p>
+                    <h3>${project.title}</h3>
+                    <p class="project-description">${project.description}</p>
+                    <div class="project-tech">
+                        ${project.technology.map(item => `<span>${item}</span>`).join("")}
+                    </div>
+                </div>
                 <div class="project-links">
                     ${createProjectLink(project.github, "GitHub")}
                     ${createProjectLink(project.demo, "在线查看")}

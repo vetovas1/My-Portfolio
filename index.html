@@ -60,6 +60,7 @@
             <a href="#about">关于我</a>
             <a href="#skills">技能</a>
             <a href="#projects">项目</a>
+            <a href="#journey">经历</a>
             <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到夜间模式">
                 🌙
             </button>
@@ -122,80 +123,147 @@
 
 
 
-<section id="about">
+<section class="content-section about-section" id="about">
+    <div class="section-heading">
+        <p class="section-kicker">ABOUT ME</p>
+        <h2>关于我</h2>
+        <p>保持好奇，持续实践，在真实项目中积累解决问题的能力。</p>
+    </div>
 
+    <div class="about-layout">
+        <div class="about-identity">
+            <div class="profile-mark" aria-hidden="true">
+                <span>CJ</span>
+                <i class="profile-orbit orbit-one"></i>
+                <i class="profile-orbit orbit-two"></i>
+            </div>
+            <div class="identity-text">
+                <h3>陈嘉祥</h3>
+                <p>软件开发学习者</p>
+                <span><i></i> 持续学习中</span>
+            </div>
+        </div>
 
-    <h2>
-        关于我
-    </h2>
+        <div class="about-story">
+            <p class="about-lead">我希望成为一名能够独立完成产品的软件工程师。</p>
+            <p>
+                目前，我正通过个人作品网站和应用项目学习 Web 开发、Python 与 AI 应用。
+                我重视清晰的结构、真实的功能，以及每一次从想法到成品的过程。
+            </p>
+            <div class="about-focus">
+                <div><span>01</span><p><strong>当前方向</strong>Web 与 AI 应用开发</p></div>
+                <div><span>02</span><p><strong>学习方式</strong>通过项目持续实践</p></div>
+            </div>
+        </div>
+    </div>
 
-
-    <p>
-
-        我正在通过实际项目学习软件开发，
-        目标是成为能够独立开发产品的软件工程师。
-
-    </p>
-
-
+    <div class="about-stats">
+        <div><strong>2</strong><span>个展示项目</span></div>
+        <div><strong>4+</strong><span>项基础技能</span></div>
+        <div><strong>∞</strong><span>持续学习与进步</span></div>
+    </div>
 </section>
 
 
 
 
 
-<section id="skills">
+<section class="content-section skills-section" id="skills">
+    <div class="section-heading">
+        <p class="section-kicker">SKILLS</p>
+        <h2>技术技能</h2>
+        <p>从前端基础出发，逐步扩展到后端、数据与 AI 应用开发。</p>
+    </div>
 
+    <div class="skills-grid">
+        <article class="skill-card">
+            <div class="skill-icon icon-blue" aria-hidden="true">&lt;/&gt;</div>
+            <p class="skill-level">正在实践</p>
+            <h3>前端开发</h3>
+            <p>构建结构清晰、响应式并具有交互体验的网页。</p>
+            <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
 
-    <h2>
-        技术技能
-    </h2>
+        <article class="skill-card">
+            <div class="skill-icon icon-green" aria-hidden="true">Py</div>
+            <p class="skill-level">持续学习</p>
+            <h3>编程与数据</h3>
+            <p>学习使用程序逻辑和数据存储解决实际问题。</p>
+            <div class="skill-tags"><span>Python</span><span>SQLite</span></div>
+        </article>
 
+        <article class="skill-card">
+            <div class="skill-icon icon-orange" aria-hidden="true">Git</div>
+            <p class="skill-level">日常使用</p>
+            <h3>开发工具</h3>
+            <p>使用版本控制记录开发过程，并发布个人项目。</p>
+            <div class="skill-tags"><span>Git</span><span>GitHub</span></div>
+        </article>
 
-    <ul>
-
-        <li>
-            HTML
-        </li>
-
-
-        <li>
-            CSS
-        </li>
-
-
-        <li>
-            JavaScript
-        </li>
-
-
-        <li>
-            Git
-        </li>
-
-
-    </ul>
-
-
+        <article class="skill-card skill-card-featured">
+            <div class="skill-icon icon-purple" aria-hidden="true">✦</div>
+            <p class="skill-level">下一阶段</p>
+            <h3>应用开发</h3>
+            <p>继续探索现代前端框架与 AI 能力的实际应用。</p>
+            <div class="skill-tags"><span>React</span><span>AI 应用</span></div>
+        </article>
+    </div>
 </section>
 
 
 
 
 
-<section id="projects">
+<section class="content-section projects-section" id="projects">
+    <div class="section-heading section-heading-row">
+        <div>
+            <p class="section-kicker">SELECTED WORK</p>
+            <h2>我的项目</h2>
+        </div>
+        <p>记录从学习、设计到开发的真实过程，每一个项目都是能力成长的证明。</p>
+    </div>
 
+    <div id="project-list" class="project-container"></div>
+</section>
 
-<h2>
-    我的项目
-</h2>
+<section class="content-section journey-section" id="journey">
+    <div class="section-heading">
+        <p class="section-kicker">MY JOURNEY</p>
+        <h2>学习经历</h2>
+        <p>不虚构经历，只记录正在发生的成长。</p>
+    </div>
 
+    <div class="journey-line">
+        <article class="journey-item">
+            <div class="journey-point"><span></span></div>
+            <div class="journey-time">2026 · 起点</div>
+            <div class="journey-card">
+                <p class="journey-number">01</p>
+                <h3>开始系统学习网页开发</h3>
+                <p>从 HTML、CSS 和 JavaScript 基础开始，理解网页结构、样式与交互。</p>
+            </div>
+        </article>
 
-<div id="project-list" class="project-container">
+        <article class="journey-item">
+            <div class="journey-point"><span></span></div>
+            <div class="journey-time">2026 · 实践</div>
+            <div class="journey-card">
+                <p class="journey-number">02</p>
+                <h3>搭建并发布个人作品网站</h3>
+                <p>使用 Git 和 GitHub 管理代码，并通过 GitHub Pages 将作品发布到互联网。</p>
+            </div>
+        </article>
 
-</div>
-
-
+        <article class="journey-item journey-current">
+            <div class="journey-point"><span></span></div>
+            <div class="journey-time">现在 · 持续中</div>
+            <div class="journey-card">
+                <p class="journey-number">03</p>
+                <h3>扩展 Python、React 与 AI 应用能力</h3>
+                <p>继续通过真实项目练习，把学习成果逐步转化为可以使用和展示的产品。</p>
+            </div>
+        </article>
+    </div>
 </section>
 
 
