@@ -1,0 +1,56 @@
+[
+    {
+        "title":"个人作品展示网站",
+
+        "description":
+        "个人开发者作品展示平台，用于展示技术能力和项目经验。",
+
+        "technology":
+        [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+
+        "image":
+        "images/portfolio.png",
+
+        "github":
+        "https://github.com/yourname",
+
+        "demo":
+        "#",
+
+        "detail":
+        "#"
+
+    },
+
+
+    {
+        "title":"个人记账系统",
+
+        "description":
+        "用于记录收入、支出并进行数据统计的管理系统。",
+
+        "technology":
+        [
+            "React",
+            "Python",
+            "SQLite"
+        ],
+
+        "image":
+        "images/account.png",
+
+        "github":
+        "#",
+
+        "demo":
+        "#",
+
+        "detail":
+        "projects/accounting.html"
+
+    }
+]
